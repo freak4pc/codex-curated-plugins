@@ -1,0 +1,22 @@
+{
+  "name": "build-ios-apps",
+  "version": "0.1.0",
+  "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance audits, Liquid Glass, and simulator debugging.",
+  "author": {
+    "name": "OpenAI (converted from Codex plugin)"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ios",
+    "swift",
+    "swiftui",
+    "app-intents",
+    "shortcuts",
+    "siri",
+    "spotlight",
+    "xcode",
+    "performance",
+    "debugging",
+    "liquid-glass"
+  ]
+}

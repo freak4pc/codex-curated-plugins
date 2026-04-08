@@ -1,0 +1,23 @@
+{
+  "name": "build-macos-apps",
+  "version": "0.1.2",
+  "description": "Build, run, test, debug, and implement native macOS apps using Xcode, SwiftUI, AppKit interop, unified logging, and shell-first desktop workflows.",
+  "author": {
+    "name": "OpenAI (converted from Codex plugin)"
+  },
+  "license": "MIT",
+  "keywords": [
+    "macos",
+    "swift",
+    "swiftui",
+    "appkit",
+    "xcode",
+    "swiftpm",
+    "debugging",
+    "codesign",
+    "logging",
+    "telemetry",
+    "oslog",
+    "liquid-glass"
+  ]
+}

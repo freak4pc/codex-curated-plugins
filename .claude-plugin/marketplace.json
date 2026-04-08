@@ -1,0 +1,29 @@
+{
+  "name": "codex-curated-plugins",
+  "owner": {
+    "name": "OpenAI"
+  },
+  "metadata": {
+    "description": "iOS and macOS development plugins for Claude Code, converted from OpenAI Codex curated plugins.",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "build-ios-apps",
+      "source": "./plugins/build-ios-apps",
+      "description": "Build iOS apps with workflows for App Intents, SwiftUI UI work, refactors, performance audits, Liquid Glass, and simulator debugging.",
+      "version": "0.1.0",
+      "keywords": ["ios", "swift", "swiftui", "xcode", "app-intents", "liquid-glass", "performance"],
+      "category": "Apple Development"
+    },
+    {
+      "name": "build-macos-apps",
+      "source": "./plugins/build-macos-apps",
+      "description": "Build, run, test, debug, and implement native macOS apps using Xcode, SwiftUI, AppKit interop, unified logging, and shell-first desktop workflows.",
+      "version": "0.1.2",
+      "keywords": ["macos", "swift", "swiftui", "appkit", "xcode", "codesign", "liquid-glass"],
+      "category": "Apple Development"
+    }
+  ]
+}
